@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz du Code de la Route</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-container" class="container">
+    <h1>Quiz du Code de la Route Belge</h1>
+    <p>Prêt(e) à tester tes connaissances ?</p>
+    
+    <div id="options-container">
+        <p><strong>Nombre de questions :</strong></p>
+        <div class="option">
+            <input type="radio" id="q10" name="numQuestions" value="10">
+            <label for="q10">10</label>
+        </div>
+        <div class="option">
+            <input type="radio" id="q20" name="numQuestions" value="20">
+            <label for="q20">20</label>
+        </div>
+        <div class="option">
+            <input type="radio" id="q30" name="numQuestions" value="30">
+            <label for="q30">30</label>
+        </div>
+        <div class="option">
+            <input type="radio" id="q40" name="numQuestions" value="40">
+            <label for="q40">40</label>
+        </div>
+        <div class="option">
+            <input type="radio" id="q50" name="numQuestions" value="50" checked> <label for="q50">50</label>
+        </div>
+    </div>
+    <button id="start-btn" class="btn start-btn">Commencer le quiz</button>
+</div>
+
+    <div id="quiz-container" class="container hide">
+        <div id="question-container">
+            <p id="question-counter"></p> <img id="question-image" src="" alt="Situation de conduite">
+            <h2 id="question-text"></h2>
+        </div>
+        <div id="answer-buttons" class="btn-grid"></div>
+        <div id="controls-container">
+            <p>Score: <span id="score">0</span></p>
+            <button id="back-to-start-btn" class="btn back-btn">Retour</button>
+            <button id="next-btn" class="next-btn btn hide">Question Suivante</button>
+        </div>
+    </div>
+
+    <div id="results-container" class="container hide">
+        <h1>Quiz Terminé !</h1>
+        <p>Ton score final est de <span id="final-score">0</span> sur <span id="total-questions">0</span>.</p>
+        <button id="restart-btn" class="btn">Recommencer</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
