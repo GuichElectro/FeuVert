@@ -1,107 +1,225 @@
-/* Style général pour la page */
+/* --- Importation de la police --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* --- Variables de couleur (pour changer facilement le thème) --- */
+:root {
+    --bg-color: #f4f7f9;
+    --primary-color: #3498db;
+    --primary-hover-color: #2980b9;
+    --correct-color: #2ecc71;
+    --wrong-color: #e74c3c;
+    --neutral-color: #7f8c8d;
+    --neutral-hover-color: #95a5a6;
+    --text-color: #34495e;
+    --container-bg: #ffffff;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* --- Style général --- */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f0f0f0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
     margin: 0;
     padding: 20px;
+    box-sizing: border-box;
 }
 
-/* Style de base pour tous nos conteneurs */
+h1 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+/* --- Conteneurs principaux --- */
 .container {
-    background-color: white;
-    padding: 2rem;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background-color: var(--container-bg);
+    padding: 2.5rem 3rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px var(--shadow-color);
     width: 800px;
-    max-width: 90%;
+    max-width: 95%;
     text-align: center;
+    border: 1px solid #e1e1e1;
 }
 
+/* --- Images et Texte des questions --- */
 #question-image {
     max-width: 100%;
-    border-radius: 5px;
+    max-height: 400px;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #eee;
+}
+
+#question-counter {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--neutral-color);
     margin-bottom: 1rem;
+}
+
+#question-text {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+/* --- Boutons (style général) --- */
+.btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    outline: none;
+}
+
+.btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active:not(:disabled) {
+    transform: translateY(1px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
 }
 
 /* Grille pour les boutons de réponse */
 .btn-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
+    gap: 15px;
     margin-top: 20px;
 }
 
-/* Style général des boutons */
-.btn {
-    background-color: #007bff;
+/* Style pour les réponses correctes/incorrectes avec icônes */
+.btn.correct, .btn.wrong {
     color: white;
-    border: none;
-    padding: 15px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 1rem;
-    transition: background-color 0.2s;
+}
+.btn.correct {
+    background-color: var(--correct-color);
+}
+.btn.wrong {
+    background-color: var(--wrong-color);
 }
 
-.btn:hover {
-    background-color: #0056b3;
+.btn.correct::after {
+    content: '  ✓';
+    font-weight: bold;
 }
 
-/* Style spécifique pour le gros bouton "Commencer" */
+.btn.wrong::after {
+    content: '  ✗';
+    font-weight: bold;
+}
+
+/* --- Écran d'accueil --- */
 .start-btn {
-    font-size: 1.5rem;
-    padding: 20px 40px;
-    margin-top: 20px;
+    font-size: 1.4rem;
+    padding: 18px 50px;
+    margin-top: 25px;
 }
 
-/* Style pour cacher un élément */
+#options-container {
+    margin: 30px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#options-container p {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#options-container input[type="radio"] {
+    display: none; /* On cache les boutons radio par défaut */
+}
+
+#options-container label {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid #ddd;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#options-container input[type="radio"]:checked + label {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+#options-container label:hover {
+    border-color: var(--primary-hover-color);
+}
+
+/* --- Contrôles pendant le quiz --- */
+#controls-container {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#controls-container p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.back-btn {
+    background-color: var(--neutral-color);
+}
+
+.back-btn:hover {
+    background-color: #6c757d;
+}
+
 .hide {
     display: none;
 }
 
-/* Style pour les réponses correctes/incorrectes */
-.btn.correct {
-    background-color: #28a745; /* Vert */
+/* --- Écran des résultats --- */
+#results-container p {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 2rem 0;
 }
 
-.btn.wrong {
-    background-color: #dc3545; /* Rouge */
-}
-/* Style pour le nouveau bouton Retour */
-.back-btn {
-    background-color: #6c757d; /* Un gris neutre */
-    float: left; /* Pour le placer à gauche */
-}
+/* --- Adaptation pour les petits écrans (Mobile) --- */
+@media (max-width: 768px) {
+    .container {
+        padding: 1.5rem;
+        margin: 10px;
+    }
 
-.back-btn:hover {
-    background-color: #5a6268;
-}
-/* Style pour le conteneur des options */
-#options-container {
-    margin: 20px 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15px; /* Espace entre les options */
-}
+    .btn-grid {
+        grid-template-columns: 1fr; /* Une seule colonne */
+    }
 
-#options-container .option {
-    display: flex;
-    align-items: center;
-}
+    #question-text {
+        font-size: 1.2rem;
+    }
 
-#options-container label {
-    margin-left: 5px;
-    font-size: 1.1rem;
-}
-/* Style pour le compteur de questions */
-#question-counter {
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: #555;
-    margin-bottom: 1rem;
+    #options-container {
+        flex-direction: column;
+    }
 }

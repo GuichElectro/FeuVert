@@ -1534,6 +1534,800 @@ const questions = [
             { text: "Le plus engagé des deux a la priorité.", correct: false }
         ]
     },
+    // 22 : Tram - Bus
+    {
+        question: "Vous approchez d'un passage à niveau signalé par une croix de Saint-André simple (une seule barre). Qu'est-ce que cela signifie ?",
+        answers: [
+            { text: "Qu'il y a une seule voie ferrée à traverser.", correct: true },
+            { text: "Qu'il y a deux voies ferrées ou plus à traverser.", correct: false },
+            { text: "Que le passage à niveau n'a pas de barrières.", correct: false },
+            { text: "Que seuls les trains lents y circulent.", correct: false }
+        ]
+    },
+    {
+        question: "À un passage à niveau, les feux rouges clignotent et le signal sonore retentit, mais les barrières ne sont pas encore abaissées. Que devez-vous faire ?",
+        answers: [
+            { text: "Passer rapidement avant que les barrières ne descendent.", correct: false },
+            { text: "Vous arrêter immédiatement avant le passage à niveau.", correct: true },
+            { text: "Passer si vous ne voyez pas de train approcher.", correct: false },
+            { text: "Ralentir et traverser avec prudence.", correct: false }
+        ]
+    },
+    {
+        question: "Quelle est la principale différence visuelle entre une 'bande bus' et un 'site spécial franchissable' (SSF) ?",
+        answers: [
+            { text: "La couleur du marquage au sol.", correct: false },
+            { text: "Une bande bus est délimitée par une ligne discontinue, un SSF par une ligne continue.", correct: true },
+            { text: "La bande bus est plus large qu'un SSF.", correct: false },
+            { text: "Il n'y a aucune différence visuelle.", correct: false }
+        ]
+    },
+    {
+        question: "Dans quel cas un conducteur de voiture est-il autorisé à rouler sur un site spécial franchissable (SSF) ?",
+        answers: [
+            { text: "Pour dépasser un véhicule lent.", correct: false },
+            { text: "Pour contourner un obstacle sur la chaussée.", correct: true },
+            { text: "Juste avant un carrefour pour se prépositionner.", correct: false },
+            { text: "Jamais, c'est strictement interdit.", correct: false }
+        ]
+    },
+    {
+        question: "Un tram a-t-il toujours la priorité ?",
+        answers: [
+            { text: "Oui, sans aucune exception.", correct: false },
+            { text: "Non, il doit toujours respecter la priorité de droite.", correct: false },
+            { text: "Oui, sauf s'il doit respecter les ordres d'un agent qualifié ou les feux de circulation.", correct: true },
+            { text: "Non, il a uniquement la priorité sur les piétons.", correct: false }
+        ]
+    },
+    {
+        question: "Dans une agglomération, un bus des transports en commun est à son arrêt et met son clignotant gauche pour repartir. Que devez-vous faire ?",
+        answers: [
+            { text: "Continuer votre route, il doit attendre que la voie soit libre.", correct: false },
+            { text: "Lui céder le passage.", correct: true },
+            { text: "Accélérer pour passer avant lui.", correct: false },
+            { text: "Klaxonner pour lui indiquer que vous arrivez.", correct: false }
+        ]
+    },
+    {
+        question: "Hors agglomération, un bus des transports en commun est à son arrêt et met son clignotant gauche pour repartir. Devez-vous lui céder le passage ?",
+        answers: [
+            { text: "Oui, comme en agglomération.", correct: false },
+            { text: "Non, hors agglomération, vous n'êtes pas tenu de lui céder le passage.", correct: true },
+            { text: "Oui, mais uniquement si c'est un bus scolaire.", correct: false },
+            { text: "Non, sauf si le bus klaxonne.", correct: false }
+        ]
+    },
+    {
+        question: "Vous approchez d'un arrêt de bus signalé uniquement par un poteau (sans marquage au sol en zigzag). À quelle distance de ce poteau est-il interdit de stationner ?",
+        answers: [
+            { text: "À moins de 5 mètres de part et d'autre.", correct: false },
+            { text: "À moins de 15 mètres de part et d'autre.", correct: true },
+            { text: "Le stationnement n'est pas interdit s'il n'y a pas de marquage.", correct: false },
+            { text: "À moins de 20 mètres de part et d'autre.", correct: false }
+        ]
+    },
+    // 23 : sens interdits
+    {
+        question: "Vous faites face à un panneau de sens interdit (rond rouge avec une barre blanche horizontale). Qui a le droit de circuler en sens inverse dans cette rue ?",
+        answers: [
+            { text: "Personne, la circulation y est totalement interdite.", correct: false },
+            { text: "Les conducteurs qui y voient un panneau 'sens unique'.", correct: true },
+            { text: "Uniquement les résidents de la rue.", correct: false },
+            { text: "Tous les véhicules à deux roues.", correct: false }
+        ]
+    },
+    {
+        question: "Sous un panneau de sens interdit se trouve un panneau additionnel 'Excepté' avec le symbole d'un vélo. Que cela signifie-t-il ?",
+        answers: [
+            { text: "La rue est une piste cyclable.", correct: false },
+            { text: "Les cyclistes peuvent emprunter la rue dans les deux sens de circulation.", correct: true },
+            { text: "Le stationnement pour vélos est autorisé.", correct: false },
+            { text: "Tous les conducteurs doivent faire attention aux cyclistes.", correct: false }
+        ]
+    },
+    {
+        question: "Quelle est la différence entre un panneau 'sens interdit' (rond rouge avec barre blanche) et un panneau 'accès interdit dans les deux sens' (rond rouge avec fond blanc) ?",
+        answers: [
+            { text: "Il n'y a aucune différence.", correct: false },
+            { text: "Le 'sens interdit' interdit l'accès dans un seul sens, l''accès interdit' l'interdit dans les deux sens.", correct: true },
+            { text: "Le 'sens interdit' s'applique aux voitures, l''accès interdit' à tous les véhicules.", correct: false },
+            { text: "L''accès interdit' ne s'applique pas aux cyclistes, le 'sens interdit' si.", correct: false }
+        ]
+    },
+    {
+        question: "Vous arrivez devant un panneau 'Accès interdit' avec un panneau additionnel 'Excepté circulation locale'. Dans quel cas pouvez-vous entrer dans cette rue ?",
+        answers: [
+            { text: "Si vous voulez prendre un raccourci.", correct: false },
+            { text: "Si vous allez rendre visite à un ami qui y habite.", correct: true },
+            { text: "Si vous passez votre examen pratique.", correct: false },
+            { text: "Si vous cherchez une place de parking.", correct: false }
+        ]
+    },
+    {
+        question: "Vous conduisez une voiture. Vous voyez un panneau d'interdiction rond avec une silhouette de moto à l'intérieur. Pouvez-vous emprunter cette rue ?",
+        answers: [
+            { text: "Non, la rue est interdite à tous les véhicules à moteur.", correct: false },
+            { text: "Oui, car le panneau ne concerne que les motocyclettes.", correct: true },
+            { text: "Non, car la voiture a plus de deux roues.", correct: false },
+            { text: "Oui, mais uniquement si vous habitez dans la rue.", correct: false }
+        ]
+    },
+    {
+        question: "Vous voyez un panneau d'interdiction rond avec une flèche indiquant l'interdiction de tourner à gauche. À qui s'adresse cette interdiction ?",
+        answers: [
+            { text: "Uniquement aux voitures et camions.", correct: false },
+            { text: "À tous les conducteurs, y compris les cyclistes (sauf exception).", correct: true },
+            { text: "Uniquement aux véhicules de plus de 3,5 tonnes.", correct: false },
+            { text: "C'est une recommandation, pas une interdiction.", correct: false }
+        ]
+    },
+    {
+        question: "Un panneau d'interdiction de faire demi-tour est placé à l'entrée d'une rue. Jusqu'où cette interdiction est-elle valable ?",
+        answers: [
+            { text: "Sur 150 mètres.", correct: false },
+            { text: "Jusqu'au carrefour suivant inclus.", correct: true },
+            { text: "Uniquement à l'endroit précis du panneau.", correct: false },
+            { text: "Dans toute l'agglomération.", correct: false }
+        ]
+    },
+    // 24 : Direction obligatoire
+    {
+        question: "Vous arrivez face à un panneau rond bleu avec une flèche pointant en diagonale vers le bas et la droite, placé sur un terre-plein. Que signifie ce panneau ?",
+        answers: [
+            { text: "Vous devez obligatoirement tourner à droite à la prochaine intersection.", correct: false },
+            { text: "Vous devez contourner l'obstacle par la droite.", correct: true },
+            { text: "La vitesse est limitée à la prochaine sortie à droite.", correct: false },
+            { text: "C'est une indication de la direction d'un parking.", correct: false }
+        ]
+    },
+    {
+        question: "Vous faites face à un panneau d'obligation rond et bleu vous ordonnant d'aller tout droit. En dessous, un panneau additionnel 'Excepté' montre un vélo et un cyclomoteur A. Qui doit suivre l'obligation ?",
+        answers: [
+            { text: "Personne, le panneau additionnel annule l'obligation.", correct: false },
+            { text: "Tous les conducteurs, y compris les cyclistes.", correct: false },
+            { text: "Tous les conducteurs, SAUF les cyclistes et les cyclomoteurs de classe A.", correct: true },
+            { text: "Uniquement les voitures.", correct: false }
+        ]
+    },
+    {
+        question: "Quelle est la différence fondamentale entre le panneau de signalisation carré bleu avec une flèche blanche et le panneau rond bleu avec une flèche blanche ?",
+        answers: [
+            { text: "Il n'y a aucune différence, ils ont la même signification.", correct: false },
+            { text: "Le panneau carré indique une rue à sens unique, tandis que le panneau rond vous oblige à suivre la direction indiquée.", correct: true },
+            { text: "Le panneau carré est une indication et le panneau rond est une interdiction.", correct: false },
+            { text: "Le panneau carré s'applique à tous les usagers et le panneau rond uniquement aux voitures.", correct: false }
+        ]
+    },
+    {
+        question: "Vous arrivez face à un îlot directionnel (un terre-plein construit) sans signalisation. Comment devez-vous le contourner ?",
+        answers: [
+            { text: "Par la gauche ou par la droite, au choix.", correct: false },
+            { text: "Par la droite.", correct: true },
+            { text: "Par la gauche.", correct: false },
+            { text: "Vous ne pouvez pas le contourner, vous devez faire demi-tour.", correct: false }
+        ]
+    },
+    {
+        question: "Est-il autorisé de s'arrêter ou de stationner sur un marquage au sol hachuré (zone d'évitement ou îlot en peinture) ?",
+        answers: [
+            { text: "Oui, l'arrêt est autorisé mais pas le stationnement.", correct: false },
+            { text: "Non, il est interdit d'y circuler, de s'y arrêter ou d'y stationner.", correct: true },
+            { text: "Oui, si c'est pour une courte durée.", correct: false },
+            { text: "Oui, mais uniquement la nuit.", correct: false }
+        ]
+    },
+    // 25 : Arret et stationnement 1
+    {
+        question: "Quelle est la définition d'un véhicule 'à l'arrêt' selon le code de la route ?",
+        answers: [
+            { text: "Un véhicule immobilisé pour une durée de moins de 2 minutes.", correct: false },
+            { text: "Un véhicule immobilisé le temps nécessaire pour embarquer/débarquer des personnes ou charger/décharger des biens.", correct: true },
+            { text: "Un véhicule immobilisé moteur tournant.", correct: false },
+            { text: "Un véhicule immobilisé devant un feu rouge.", correct: false }
+        ]
+    },
+    {
+        question: "Votre voiture est immobilisée dans un embouteillage. Êtes-vous considéré comme 'à l'arrêt' ou 'en stationnement' ?",
+        answers: [
+            { text: "Vous êtes 'à l'arrêt'.", correct: false },
+            { text: "Ni l'un ni l'autre. Votre véhicule est simplement 'immobilisé' par la circulation.", correct: true },
+            { text: "Vous êtes 'en stationnement'.", correct: false },
+            { text: "Cela dépend de la durée de l'immobilisation.", correct: false }
+        ]
+    },
+    {
+        question: "Hors agglomération, s'il y a un accotement praticable à votre droite, où devez-vous stationner ?",
+        answers: [
+            { text: "Sur la chaussée, le plus à droite possible.", correct: false },
+            { text: "Sur l'accotement.", correct: true },
+            { text: "Partiellement sur l'accotement et sur la chaussée.", correct: false },
+            { text: "Le stationnement est interdit hors agglomération.", correct: false }
+        ]
+    },
+    {
+        question: "Dans une rue à double sens de circulation, de quel côté devez-vous vous arrêter ou stationner ?",
+        answers: [
+            { text: "Du côté droit ou gauche, au choix.", correct: false },
+            { text: "Uniquement à droite dans votre sens de marche.", correct: true },
+            { text: "Uniquement à gauche pour ne pas gêner.", correct: false },
+            { text: "Du côté où il y a le plus de place.", correct: false }
+        ]
+    },
+    {
+        question: "Lequel de ces lieux est autorisé pour l'arrêt et le stationnement ?",
+        answers: [
+            { text: "Sur une piste cyclable.", correct: false },
+            { text: "Sur un trottoir.", correct: false },
+            { text: "Sur une bande cyclable suggérée.", correct: true },
+            { text: "Sur un passage pour piétons.", correct: false }
+        ]
+    },
+    {
+        question: "Vous approchez d'un carrefour SANS feux de signalisation. À quelle distance minimale de ce carrefour est-il interdit de s'arrêter ?",
+        answers: [
+            { text: "À moins de 20 mètres.", correct: false },
+            { text: "À moins de 5 mètres.", correct: true },
+            { text: "La distance n'est pas réglementée.", correct: false },
+            { text: "À moins de 15 mètres.", correct: false }
+        ]
+    },
+    {
+        question: "Vous approchez d'un carrefour AVEC des feux de signalisation. À quelle distance minimale AVANT ces feux est-il interdit de s'arrêter ?",
+        answers: [
+            { text: "À moins de 5 mètres.", correct: false },
+            { text: "À moins de 20 mètres.", correct: true },
+            { text: "À moins de 15 mètres.", correct: false },
+            { text: "L'arrêt est autorisé juste avant les feux.", correct: false }
+        ]
+    },
+    {
+        question: "Où est-il interdit de s'arrêter ou de stationner sur la chaussée ?",
+        answers: [
+            { text: "Sur un pont.", correct: false },
+            { text: "Sous un pont.", correct: true },
+            { text: "Dans une rue à sens unique.", correct: false },
+            { text: "Devant un garage.", correct: false }
+        ]
+    },
+    {
+        question: "Vous stationnez votre voiture derrière un autre véhicule. Quelle distance minimale devez-vous laisser entre les deux ?",
+        answers: [
+            { text: "L'espace nécessaire pour manœuvrer.", correct: false },
+            { text: "Au moins 1 mètre.", correct: true },
+            { text: "50 centimètres.", correct: false },
+            { text: "La loi ne précise aucune distance.", correct: false }
+        ]
+    },
+    // 26 : arret et stationnement 2
+    {
+        question: "Vous souhaitez stationner près d'un panneau indiquant un arrêt de bus. À quelle distance minimale de ce panneau devez-vous vous garer ?",
+        answers: [
+            { text: "5 mètres", correct: false },
+            { text: "15 mètres de part et d'autre", correct: true },
+            { text: "20 mètres", correct: false },
+            { text: "Juste après le panneau.", correct: false }
+        ]
+    },
+    {
+        question: "Vous voulez vous garer devant le garage de votre propre maison. Que devez-vous faire pour en avoir le droit ?",
+        answers: [
+            { text: "Rien, vous avez toujours le droit de vous garer devant votre garage.", correct: false },
+            { text: "Reproduire visiblement votre plaque d'immatriculation sur la porte du garage.", correct: true },
+            { text: "Mettre un disque de stationnement.", correct: false },
+            { text: "C'est toujours interdit, même pour le propriétaire.", correct: false }
+        ]
+    },
+    {
+        question: "Vous souhaitez stationner sur une chaussée à deux sens de circulation. Quelle est la largeur minimale de passage que vous devez laisser pour les autres véhicules ?",
+        answers: [
+            { text: "La largeur d'une voiture.", correct: false },
+            { text: "Au moins 3 mètres.", correct: true },
+            { text: "5 mètres.", correct: false },
+            { text: "La loi ne précise pas de largeur.", correct: false }
+        ]
+    },
+    {
+        question: "Sur une chaussée à deux sens, il y a déjà une voiture garée à droite. Où est-il interdit de vous stationner ?",
+        answers: [
+            { text: "Derrière cette voiture, à plus d'un mètre.", correct: false },
+            { text: "Du côté opposé (à gauche), si cela empêche le croisement de deux autres véhicules.", correct: true },
+            { text: "Devant cette voiture.", correct: false },
+            { text: "Le stationnement en face d'un autre véhicule est toujours autorisé.", correct: false }
+        ]
+    },
+    {
+        question: "Vous roulez HORS agglomération sur une voie prioritaire. Où est-il INTERDIT de stationner ?",
+        answers: [
+            { text: "Sur l'accotement.", correct: false },
+            { text: "Sur la chaussée.", correct: true },
+            { text: "Le stationnement est entièrement interdit sur une voie prioritaire.", correct: false },
+            { text: "Nulle part, le stationnement est autorisé partout.", correct: false }
+        ]
+    },
+    {
+        question: "Vous roulez EN agglomération sur une voie prioritaire. Où pouvez-vous stationner ?",
+        answers: [
+            { text: "Uniquement sur l'accotement.", correct: false },
+            { text: "Sur la chaussée et sur l'accotement.", correct: true },
+            { text: "Nulle part, c'est interdit.", correct: false },
+            { text: "Uniquement sur la chaussée.", correct: false }
+        ]
+    },
+    {
+        question: "Que signifie une ligne jaune discontinue peinte le long du trottoir ?",
+        answers: [
+            { text: "L'arrêt et le stationnement y sont interdits.", correct: false },
+            { text: "L'arrêt y est autorisé, mais le stationnement y est interdit.", correct: true },
+            { text: "Cela délimite une piste cyclable.", correct: false },
+            { text: "Cela n'a aucune signification réglementaire.", correct: false }
+        ]
+    },
+    {
+        question: "Vous voyez un panneau de stationnement alterné semi-mensuel indiquant '1-15'. Où cette interdiction s'applique-t-elle ?",
+        answers: [
+            { text: "Sur la chaussée et sur l'accotement.", correct: false },
+            { text: "Uniquement sur la chaussée (vous pouvez donc stationner sur l'accotement).", correct: true },
+            { text: "Uniquement sur l'accotement.", correct: false },
+            { text: "Dans toute la rue, des deux côtés.", correct: false }
+        ]
+    },
+    {
+        question: "Dans une rue où le stationnement est alterné semi-mensuel, à quel moment devez-vous changer votre voiture de côté ?",
+        answers: [
+            { text: "Le matin du 1er et du 16 de chaque mois.", correct: false },
+            { text: "Le dernier jour de la période, entre 19h30 et 20h.", correct: true },
+            { text: "À minuit, le dernier jour de la période.", correct: false },
+            { text: "Quand vous y pensez, il y a une tolérance de 24h.", correct: false }
+        ]
+    },
+    // 27 : Arret et stationnement
+    {
+        question: "Vous vous garez dans une 'zone bleue' un jour ouvrable à 10h40. Sur quelle heure devez-vous régler votre disque de stationnement ?",
+        answers: [
+            { text: "10h30", correct: false },
+            { text: "11h00", correct: true },
+            { text: "10h40", correct: false },
+            { text: "10h00", correct: false }
+        ]
+    },
+    {
+        question: "Dans une 'zone bleue', à partir de quelle heure le disque de stationnement est-il généralement obligatoire les jours ouvrables ?",
+        answers: [
+            { text: "Dès 7h du matin.", correct: false },
+            { text: "Dès 9h du matin.", correct: true },
+            { text: "Dès 8h du matin.", correct: false },
+            { text: "Le disque n'est jamais obligatoire le matin.", correct: false }
+        ]
+    },
+    {
+        question: "Vous vous garez à une place avec un horodateur, mais celui-ci est visiblement en panne. Que devez-vous faire ?",
+        answers: [
+            { text: "Vous pouvez stationner gratuitement sans rien faire.", correct: false },
+            { text: "Vous devez utiliser votre disque de stationnement.", correct: true },
+            { text: "Vous devez chercher une autre place.", correct: false },
+            { text: "Vous ne pouvez que vous y arrêter, pas stationner.", correct: false }
+        ]
+    },
+    {
+        question: "Vous voyez un panneau de stationnement (lettre P) avec le symbole d'une voiture en dessous. Lequel de ces véhicules, que vous pouvez conduire avec un permis B, n'a PAS le droit de s'y garer ?",
+        answers: [
+            { text: "Une voiture.", correct: false },
+            { text: "Une camionnette.", correct: true },
+            { text: "Un minibus.", correct: false },
+            { text: "Une motocyclette.", correct: false }
+        ]
+    },
+    {
+        question: "Un panneau de stationnement (lettre P) a en dessous un symbole montrant un véhicule avec deux roues sur le trottoir. Que signifie-t-il ?",
+        answers: [
+            { text: "C'est une suggestion, vous pouvez vous garer comme vous voulez.", correct: false },
+            { text: "Il est obligatoire de stationner en partie sur la chaussée et en partie sur l'accotement/trottoir.", correct: true },
+            { text: "Il est interdit de stationner sur le trottoir.", correct: false },
+            { text: "Le stationnement est réservé aux véhicules à deux roues.", correct: false }
+        ]
+    },
+    {
+        question: "Avant de quitter votre véhicule en stationnement, quelle action est primordiale et éliminatoire à l'examen pratique si vous l'oubliez ?",
+        answers: [
+            { text: "Fermer les fenêtres.", correct: false },
+            { text: "Tirer le frein à main.", correct: true },
+            { text: "Retirer la clé du contact.", correct: false },
+            { text: "Éteindre la radio.", correct: false }
+        ]
+    },
+    {
+        question: "Pendant combien de temps maximum une voiture en panne peut-elle rester sur la voie publique ?",
+        answers: [
+            { text: "12 heures.", correct: false },
+            { text: "24 heures.", correct: true },
+            { text: "48 heures.", correct: false },
+            { text: "Jusqu'à ce qu'elle soit réparée.", correct: false }
+        ]
+    },
+    {
+        question: "Est-il autorisé de placer une pancarte 'À VENDRE' sur votre véhicule stationné sur la voie publique ?",
+        answers: [
+            { text: "Oui, si le stationnement est payé.", correct: false },
+            { text: "Non, c'est interdit.", correct: true },
+            { text: "Oui, mais pour une durée maximale de 24 heures.", correct: false },
+            { text: "Oui, si cela ne gêne pas la visibilité des autres conducteurs.", correct: false }
+        ]
+    },
+    // 28 : Alcohol et drogue
+    {
+        question: "Qui peut être soumis à un contrôle d'alcoolémie par la police ?",
+        answers: [
+            { text: "Uniquement les conducteurs de voitures.", correct: false },
+            { text: "Toute personne qui conduit ou s'apprête à conduire un véhicule ou une monture.", correct: true },
+            { text: "Uniquement les personnes impliquées dans un accident.", correct: false },
+            { text: "Les passagers d'un véhicule dont le conducteur est suspecté d'être ivre.", correct: false }
+        ]
+    },
+    {
+        question: "Lors d'un test de l'haleine, l'appareil affiche 'A' (Alarme). Qu'est-ce que cela signifie ?",
+        answers: [
+            { text: "Votre taux est sûr, vous pouvez repartir.", correct: false },
+            { text: "Votre taux se situe entre 0,22 mg/l et 0,35 mg/l, vous devrez subir une analyse plus précise.", correct: true },
+            { text: "Votre taux est supérieur à 0,35 mg/l.", correct: false },
+            { text: "L'appareil est en panne.", correct: false }
+        ]
+    },
+    {
+        question: "Vous refusez de vous soumettre à un test de l'haleine sans motif légitime. Comment serez-vous considéré ?",
+        answers: [
+            { text: "Vous recevrez juste un avertissement.", correct: false },
+            { text: "Vous serez considéré comme 'P' (Positif) et recevrez une interdiction de conduire de 6 heures.", correct: true },
+            { text: "La police devra vous emmener pour une prise de sang.", correct: false },
+            { text: "Vous serez considéré comme 'S' (Safe) par défaut.", correct: false }
+        ]
+    },
+    {
+        question: "Le résultat de votre analyse de l'haleine est de 0,30 mg/l d'alcool par litre d'air. Quelle est la sanction immédiate ?",
+        answers: [
+            { text: "Aucune, vous êtes en dessous de la limite.", correct: false },
+            { text: "Une interdiction de conduire de 3 heures et une amende.", correct: true },
+            { text: "Une interdiction de conduire de 6 heures.", correct: false },
+            { text: "Un retrait immédiat du permis pour 15 jours.", correct: false }
+        ]
+    },
+    {
+        question: "Le résultat de votre analyse de l'haleine est de 0,40 mg/l d'alcool par litre d'air. Quelle est la sanction immédiate ?",
+        answers: [
+            { text: "Une interdiction de conduire de 3 heures.", correct: false },
+            { text: "Une interdiction de conduire de 6 heures et une amende.", correct: true },
+            { text: "Juste une amende, sans interdiction de conduire.", correct: false },
+            { text: "Un avertissement.", correct: false }
+        ]
+    },
+    {
+        question: "Dans quelle situation une prise de sang peut-elle être effectuée ?",
+        answers: [
+            { text: "Si le conducteur le demande pour avoir un résultat plus précis.", correct: false },
+            { text: "Lorsque l'analyse de l'haleine est impossible (ex: blessé emmené à l'hôpital).", correct: true },
+            { text: "À chaque fois que le test de l'haleine est positif.", correct: false },
+            { text: "Uniquement en cas de suspicion de consommation de drogues.", correct: false }
+        ]
+    },
+    {
+        question: "Suite à un contrôle salivaire positif aux drogues, quelle est la durée de l'interdiction de conduire immédiate ?",
+        answers: [
+            { text: "3 heures.", correct: false },
+            { text: "12 heures.", correct: true },
+            { text: "6 heures.", correct: false },
+            { text: "24 heures.", correct: false }
+        ]
+    },
+    // 29 : Accident
+    {
+        question: "Vous êtes impliqué dans un accident uniquement matériel (sans blessés). Quelle est votre première obligation si votre véhicule peut encore rouler ?",
+        answers: [
+            { text: "Appeler immédiatement la police.", correct: false },
+            { text: "Essayer de stationner votre véhicule à un endroit sûr et autorisé.", correct: true },
+            { text: "Laisser le véhicule sur place et placer le triangle de danger.", correct: false },
+            { text: "Prendre des photos avant de déplacer quoi que ce soit.", correct: false }
+        ]
+    },
+    {
+        question: "Vous tombez en panne sur une route ordinaire et ne pouvez pas déplacer votre véhicule. À quelle distance minimale devez-vous placer le triangle de danger ?",
+        answers: [
+            { text: "À au moins 100 mètres.", correct: false },
+            { text: "À au moins 30 mètres.", correct: true },
+            { text: "Juste derrière le véhicule.", correct: false },
+            { text: "À 50 mètres, pour qu'il soit visible.", correct: false }
+        ]
+    },
+    {
+        question: "Dans le cadre d'un accident sans blessés, quand n'êtes-vous PAS obligé d'appeler la police ?",
+        answers: [
+            { text: "Si l'autre conducteur est d'accord pour ne pas les appeler.", correct: false },
+            { text: "Si les deux parties remplissent et signent un constat européen d'accident.", correct: true },
+            { text: "Si les dégâts sont inférieurs à 500 euros.", correct: false },
+            { text: "Jamais, la police doit toujours être prévenue.", correct: false }
+        ]
+    },
+    {
+        question: "Vous avez un accident avec un blessé grave qui ne peut être déplacé. Quelle est l'une de vos premières priorités ?",
+        answers: [
+            { text: "Remplir le constat d'accident.", correct: false },
+            { text: "Tout mettre en œuvre pour éviter un suraccident (triangle, warnings...).", correct: true },
+            { text: "Déplacer le blessé sur le bas-côté.", correct: false },
+            { text: "Noter immédiatement le numéro de plaque de l'autre véhicule.", correct: false }
+        ]
+    },
+    {
+        question: "Sur une autoroute, où est-il obligatoire pour le conducteur de porter son gilet de sécurité réfléchissant ?",
+        answers: [
+            { text: "Uniquement s'il fait nuit.", correct: false },
+            { text: "Dès qu'il quitte son véhicule immobilisé sur la chaussée ou la bande d'arrêt d'urgence.", correct: true },
+            { text: "Seulement en cas d'accident avec blessés.", correct: false },
+            { text: "Le gilet n'est pas obligatoire, seulement conseillé.", correct: false }
+        ]
+    },
+    {
+        question: "Vous arrivez sur les lieux d'un accident impliquant un motard, qui est au sol et inconscient. Que devez-vous faire concernant son casque ?",
+        answers: [
+            { text: "Lui retirer immédiatement pour vérifier sa respiration.", correct: false },
+            { text: "Ne pas retirer son casque, sauf s'il a des difficultés à respirer ou vomit.", correct: true },
+            { text: "Lui retirer uniquement si vous voyez du sang.", correct: false },
+            { text: "Toujours lui retirer son casque, c'est la procédure.", correct: false }
+        ]
+    },
+    {
+        question: "Un blessé conscient lors d'un accident vous demande à boire. Que faites-vous ?",
+        answers: [
+            { text: "Vous lui donnez de l'eau, mais pas de boisson sucrée.", correct: false },
+            { text: "Il est recommandé de ne rien lui donner à boire ni à manger.", correct: true },
+            { text: "Vous lui donnez un antidouleur avec un peu d'eau.", correct: false },
+            { text: "Vous pouvez lui donner à boire s'il n'a pas de blessure visible au ventre.", correct: false }
+        ]
+    },
+    {
+        question: "En cas d'incendie ou de fumée épaisse dans un tunnel, vous devez abandonner votre véhicule. Quelle est la consigne la plus importante ?",
+        answers: [
+            { text: "Prendre vos papiers et verrouiller la voiture.", correct: false },
+            { text: "Laisser la clé sur le contact et quitter le tunnel via une sortie de secours.", correct: true },
+            { text: "Essayer de faire demi-tour.", correct: false },
+            { text: "Vous garer le plus à gauche possible.", correct: false }
+        ]
+    },
+    {
+        question: "Qu'est-ce qui définit un 'délit de fuite' ?",
+        answers: [
+            { text: "Ne pas s'entendre avec l'autre conducteur sur le constat.", correct: false },
+            { text: "Quitter intentionnellement le lieu d'un accident pour échapper aux constatations.", correct: true },
+            { text: "Ne pas appeler la police après un accident matériel.", correct: false },
+            { text: "Ne pas avoir ses papiers d'assurance sur soi.", correct: false }
+        ]
+    },
+    // 30 : consommation carburant
+    {
+        question: "Pour une conduite économique, à quel régime moteur est-il conseillé de passer à la vitesse supérieure avec une voiture DIESEL ?",
+        answers: [
+            { text: "Entre 1500 et 2000 tours/minute.", correct: true },
+            { text: "Entre 2000 et 2500 tours/minute.", correct: false },
+            { text: "Entre 2500 et 3000 tours/minute.", correct: false },
+            { text: "Le plus tard possible pour avoir plus de puissance.", correct: false }
+        ]
+    },
+    {
+        question: "Pour une conduite économique, à quel régime moteur est-il conseillé de passer à la vitesse supérieure avec une voiture ESSENCE ?",
+        answers: [
+            { text: "Entre 1500 et 2000 tours/minute.", correct: false },
+            { text: "Entre 2000 et 2500 tours/minute.", correct: true },
+            { text: "Entre 2500 et 3000 tours/minute.", correct: false },
+            { text: "Le régime n'a pas d'influence sur la consommation.", correct: false }
+        ]
+    },
+    {
+        question: "Quelle action augmente le plus la consommation de carburant en raison de la résistance à l'air ?",
+        answers: [
+            { text: "Utiliser la climatisation.", correct: false },
+            { text: "Rouler avec un coffre de toit.", correct: true },
+            { text: "Avoir des pneus légèrement sous-gonflés.", correct: false },
+            { text: "Transporter un passager.", correct: false }
+        ]
+    },
+    {
+        question: "Pour transporter des vélos de la manière la plus économique possible, où est-il préférable de les fixer ?",
+        answers: [
+            { text: "Sur le toit de la voiture.", correct: false },
+            { text: "À l'arrière de la voiture.", correct: true },
+            { text: "À l'intérieur du véhicule, même si cela demande de les démonter.", correct: false },
+            { text: "L'emplacement n'a pas d'impact sur la consommation.", correct: false }
+        ]
+    },
+    {
+        question: "Lequel de ces équipements, s'il est utilisé, augmente la consommation de carburant car il demande de l'électricité au moteur ?",
+        answers: [
+            { text: "La direction assistée.", correct: false },
+            { text: "La climatisation et le chauffage des sièges.", correct: true },
+            { text: "Les phares.", correct: false },
+            { text: "L'ABS.", correct: false }
+        ]
+    },
+    {
+        question: "Vous devez effectuer un long trajet sur autoroute avec la voiture chargée. Que devez-vous faire concernant la pression des pneus ?",
+        answers: [
+            { text: "La diminuer pour plus de confort.", correct: false },
+            { text: "L'augmenter légèrement.", correct: true },
+            { text: "Ne rien changer.", correct: false },
+            { text: "La vérifier seulement à l'arrivée.", correct: false }
+        ]
+    },
+    {
+        question: "Vous êtes immobilisé devant un passage à niveau fermé et l'attente s'annonce longue. Quelle est la recommandation du code de la route ?",
+        answers: [
+            { text: "Laisser tourner le moteur pour ne pas vider la batterie.", correct: false },
+            { text: "Couper le moteur.", correct: true },
+            { text: "Mettre le chauffage pour patienter.", correct: false },
+            { text: "Garder le moteur allumé si l'attente est de moins de 2 minutes.", correct: false }
+        ]
+    },
+    {
+        question: "Qu'est-ce qu'une 'conduite défensive' ?",
+        answers: [
+            { text: "Rouler très lentement en toutes circonstances.", correct: false },
+            { text: "Regarder loin et anticiper les dangers potentiels pour éviter les freinages brusques.", correct: true },
+            { text: "Klaxonner systématiquement à chaque intersection.", correct: false },
+            { text: "Rester sur la bande de gauche pour ne pas être gêné.", correct: false }
+        ]
+    },
+    // 31 : la technique
+    {
+        question: "Quelle est la profondeur minimale légale des rainures principales d'un pneu de voiture ?",
+        answers: [
+            { text: "2,6 mm", correct: false },
+            { text: "1,6 mm", correct: true },
+            { text: "1 mm", correct: false },
+            { text: "Il n'y a pas de minimum légal.", correct: false }
+        ]
+    },
+    {
+        question: "Que risque principalement un pneu sous-gonflé (pression trop basse) à grande vitesse ?",
+        answers: [
+            { text: "Une meilleure adhérence.", correct: false },
+            { text: "Un risque d'éclatement dû à la surchauffe.", correct: true },
+            { text: "Une usure uniquement au centre du pneu.", correct: false },
+            { text: "Aucun risque particulier.", correct: false }
+        ]
+    },
+    {
+        question: "Vous conduisez sur l'autoroute avec des pneus cloutés. Quelle est votre vitesse maximale autorisée ?",
+        answers: [
+            { text: "120 km/h", correct: false },
+            { text: "90 km/h", correct: true },
+            { text: "70 km/h", correct: false },
+            { text: "60 km/h", correct: false }
+        ]
+    },
+    {
+        question: "Dans quelles conditions pouvez-vous utiliser des chaînes à neige ?",
+        answers: [
+            { text: "Uniquement lorsqu'il pleut fortement.", correct: false },
+            { text: "Uniquement lorsqu'il y a de la neige ou du verglas sur la chaussée.", correct: true },
+            { text: "Dès que la température descend en dessous de 0°C.", correct: false },
+            { text: "Jamais, c'est interdit en Belgique.", correct: false }
+        ]
+    },
+    {
+        question: "Sur une inscription de pneu '165/70 R 14 81 T', que représente la lettre 'T' ?",
+        answers: [
+            { text: "Le type de gomme (Tendre).", correct: false },
+            { text: "Un indice de vitesse maximale.", correct: true },
+            { text: "La date de fabrication.", correct: false },
+            { text: "L'indice de charge.", correct: false }
+        ]
+    },
+    {
+        question: "Pour assurer une usure uniforme, il est conseillé de permuter les pneus. Comment cette permutation se fait-elle généralement ?",
+        answers: [
+            { text: "On échange les pneus avant et arrière du même côté.", correct: false },
+            { text: "On effectue une permutation en croix (ex: avant-gauche vers arrière-droit).", correct: true },
+            { text: "On ne permute que les pneus avant.", correct: false },
+            { text: "La permutation des pneus est déconseillée.", correct: false }
+        ]
+    },
+    {
+        question: "Quel est le bon moment pour vérifier le niveau d'huile du moteur ?",
+        answers: [
+            { text: "Juste après un long trajet, quand le moteur est bien chaud.", correct: false },
+            { text: "Lorsque le moteur est froid et que la voiture est sur un sol plat.", correct: true },
+            { text: "Lorsque le moteur tourne au ralenti.", correct: false },
+            { text: "Le moment n'a pas d'importance.", correct: false }
+        ]
+    },
+    {
+        question: "Vous approchez d'un virage serré. Quelle est la bonne technique de freinage ?",
+        answers: [
+            { text: "Freiner fortement juste au milieu du virage.", correct: false },
+            { text: "Ralentir suffisamment AVANT d'entrer dans le virage.", correct: true },
+            { text: "Accélérer avant le virage et freiner dedans.", correct: false },
+            { text: "Ne pas freiner du tout pour garder l'adhérence.", correct: false }
+        ]
+    },
+    {
+        question: "En cas de dérapage où l'arrière de la voiture glisse (survirage), quel est le premier réflexe à avoir ?",
+        answers: [
+            { text: "Freiner brusquement.", correct: false },
+            { text: "Contre-braquer (tourner le volant dans le sens du dérapage), débrayer et lâcher l'accélérateur.", correct: true },
+            { text: "Accélérer pour reprendre de l'adhérence.", correct: false },
+            { text: "Lâcher le volant.", correct: false }
+        ]
+    },
+    {
+        question: "Vous êtes immobilisé dans un embouteillage. Pouvez-vous utiliser votre téléphone portable en le tenant en main ?",
+        answers: [
+            { text: "Oui, car le véhicule ne roule pas.", correct: false },
+            { text: "Non, être à l'arrêt dans un embouteillage n'est pas considéré comme 'être stationné'.", correct: true },
+            { text: "Oui, mais uniquement pour consulter le GPS.", correct: false },
+            { text: "Oui, si c'est pour un appel de moins d'une minute.", correct: false }
+        ]
+    },
+    // 32 : Infraction 3 et 4 degrés
+    {
+        question: "Laquelle de ces actions est considérée comme une infraction du QUATRIÈME degré, la catégorie la plus grave ?",
+        answers: [
+            { text: "Ne pas mettre son clignotant.", correct: false },
+            { text: "Faire demi-tour sur une autoroute.", correct: true },
+            { text: "Dépasser la vitesse autorisée de 10 km/h.", correct: false },
+            { text: "Se garer sur un emplacement réservé.", correct: false }
+        ]
+    },
+    {
+        question: "Vous arrivez à un carrefour où la visibilité est très mauvaise. Le conducteur qui vous précède dépasse un cycliste. Un autre conducteur vous suit de près. Que devez-vous faire ?",
+        answers: [
+            { text: "Dépasser également, pour ne pas ralentir celui qui vous suit.", correct: false },
+            { text: "Ne pas dépasser et attendre que les conditions de visibilité s'améliorent.", correct: true },
+            { text: "Klaxonner pour signaler le danger.", correct: false },
+            { text: "Vous pouvez dépasser, car le véhicule devant vous l'a fait.", correct: false }
+        ]
+    },
+    {
+        question: "Vous tournez à gauche et devez pour cela traverser la trajectoire d'un véhicule venant en sens inverse. Qui doit céder le passage ?",
+        answers: [
+            { text: "Personne, le croisement se fait simultanément.", correct: false },
+            { text: "Vous, car vous tournez à gauche et coupez sa trajectoire.", correct: true },
+            { text: "Le véhicule venant en sens inverse, car vous êtes engagé.", correct: false },
+            { text: "La priorité de droite s'applique.", correct: false }
+        ]
+    },
+    {
+        question: "Ignorer l'injonction d'un agent qualifié (par exemple, un bras levé vous ordonnant l'arrêt) est une infraction de quel degré ?",
+        answers: [
+            { text: "1er degré.", correct: false },
+            { text: "3ème ou 4ème degré, parmi les plus graves.", correct: true },
+            { text: "2ème degré.", correct: false },
+            { text: "Ce n'est pas une infraction si vous n'avez pas vu l'agent.", correct: false }
+        ]
+    },
+    {
+        question: "À l'approche du sommet d'une côte où la visibilité est insuffisante, quel véhicule pouvez-vous encore dépasser ?",
+        answers: [
+            { text: "Une voiture.", correct: false },
+            { text: "Un cycliste (si la manœuvre est brève et sûre).", correct: true },
+            { text: "Une moto.", correct: false },
+            { text: "Aucun, tout dépassement est interdit.", correct: false }
+        ]
+    },
+    {
+        question: "Franchir un passage à niveau alors que les barrières sont en mouvement ou que les feux rouges clignotent est une infraction de...",
+        answers: [
+            { text: "1er degré.", correct: false },
+            { text: "4ème degré.", correct: true },
+            { text: "2ème degré.", correct: false },
+            { text: "3ème degré.", correct: false }
+        ]
+    },
+    {
+        question: "Quelle action est considérée comme une infraction grave du 3ème degré ?",
+        answers: [
+            { text: "Rouler à 55 km/h dans une agglomération limitée à 50 km/h.", correct: false },
+            { text: "Ne pas céder le passage à un piéton qui est engagé sur un passage pour piétons.", correct: true },
+            { text: "Oublier de mettre son disque de stationnement.", correct: false },
+            { text: "Stationner à moins de 15m d'un arrêt de bus.", correct: false }
+        ]
+    },
 ];
 
 // --- 2. On récupère les éléments HTML dont on a besoin ---
@@ -1571,9 +2365,10 @@ nextButton.addEventListener('click', () => {
     currentQuestionIndex++;
     showQuestion();
 });
+// C'est la nouvelle version
 restartButton.addEventListener('click', () => {
     resultsContainer.classList.add('hide');
-    startQuiz();
+    startContainer.classList.remove('hide');
 });
 
 backToStartButton.addEventListener('click', backToStart); // NOUVEAU : On ajoute l'événement pour le bouton Retour
